@@ -1,10 +1,10 @@
-# AI Code Review Generator 🚀
+# AI Code Review Generator 
 
 An AI-powered Code Review Application built using **Python, Streamlit, LangChain, Gemini API, and Langfuse**. The application analyzes source code and provides intelligent feedback on code quality, bugs, security issues, and improvement suggestions.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Code reviews are an essential part of software development, but manual reviews can be time-consuming. This project automates the code review process using Google's Gemini LLM.
 
@@ -21,7 +21,7 @@ The project also integrates **Langfuse** for monitoring, tracing, and evaluating
 
 ---
 
-## ✨ Features
+## Features
 
 ### AI Code Review
 - Detects syntax issues
@@ -76,7 +76,7 @@ Built with Streamlit and Ace Editor for:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 AI-Code-Review-Generator/
@@ -109,7 +109,7 @@ AI-Code-Review-Generator/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### 1. Clone Repository
 
@@ -144,7 +144,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🔑 Environment Variables
+## Environment Variables
 
 Create a `.env` file in the project root directory.
 
@@ -160,7 +160,7 @@ LANGFUSE_HOST=https://cloud.langfuse.com
 
 ---
 
-## 🤖 Gemini API Setup
+## Gemini API Setup
 
 1. Go to Google AI Studio.
 2. Generate an API key.
@@ -174,7 +174,7 @@ GOOGLE_API_KEY=AIzaxxxxxxxxxxxxxxxxxxxx
 
 ---
 
-## 📊 Langfuse Setup
+## Langfuse Setup
 
 1. Create a Langfuse account.
 2. Create a project.
@@ -189,7 +189,7 @@ LANGFUSE_SECRET_KEY=sk-lf-xxxx
 
 ---
 
-## ▶️ Run the Application
+## Run the Application
 
 Start the Streamlit application:
 
@@ -205,7 +205,7 @@ http://localhost:8501
 
 ---
 
-## 🧪 Evaluation
+## Evaluation
 
 Run evaluation workflow:
 
@@ -220,7 +220,7 @@ This will:
 
 ---
 
-## 🔍 Test Langfuse Connection
+## Test Langfuse Connection
 
 ```bash
 python test_langfuse.py
@@ -234,7 +234,7 @@ Langfuse Connected Successfully
 
 ---
 
-## 📋 Example
+## Example
 
 ### Input Code
 
@@ -261,7 +261,7 @@ def f(x):
 
 ---
 
-## 🔄 Application Workflow
+## Application Workflow
 
 ```text
 User Input Code
@@ -287,7 +287,7 @@ Review Results
 
 ---
 
-## 🔒 Security
+## Security
 
 - User code is never executed.
 - Source code is analyzed as plain text.
@@ -296,7 +296,7 @@ Review Results
 
 ---
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project, you can learn:
 
@@ -328,14 +328,9 @@ Skills:
 
 ---
 
-## ⭐ Support
+##  Support
 
-If you found this project useful, please give it a ⭐ on GitHub.
+If you found this project useful, please give it a on GitHub.
 
 Contributions, suggestions, and feedback are always welcome.
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
