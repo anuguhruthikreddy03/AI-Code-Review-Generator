@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-google-genai
+python-dotenv
+pydantic
+google-genai
+langfuse==3.0.6
+streamlit-ace
